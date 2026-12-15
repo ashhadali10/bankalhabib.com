@@ -86,7 +86,3 @@ The following are generally not considered valid vulnerabilities under this prog
 8. Questions
 
 For any questions about scope, testing, or these guidelines, contact security@zeffy.com before proceeding.
-
----
-
-These guidelines may be updated at any time. The latest version will be provided upon request.
