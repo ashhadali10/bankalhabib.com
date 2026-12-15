@@ -51,7 +51,7 @@ Please include:
 · Your contact details for follow-up
 · Whether you intend to publish (and when)
 
-Encryption: If you need to send sensitive details, request our PGP key at security@domain.com before sending.
+Encryption: If you need to send sensitive details, request our PGP key at security@zeffy.com before sending.
 
 5. Disclosure Process & Timeline
 
