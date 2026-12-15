@@ -1,7 +1,6 @@
 # zeffy.com
 Responsible Disclosure Guidelines
 
-Client: zeffy
 Scope: *.zeffy.com (all subdomains of zeffy.com)
 Contact: security@zeffy.com
 
