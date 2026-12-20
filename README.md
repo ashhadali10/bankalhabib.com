@@ -1,20 +1,20 @@
-# zeffy.com
+# bankalhabib.com
 Responsible Disclosure Guidelines
 
-Scope: *.zeffy.com (all subdomains of zeffy.com)
-Contact: security@zeffy.com
+Scope: *.bankalhabib.com (all subdomains of bankalhabib.com)
+Contact: security@bankalhabib.com
 
 ---
 
 1. Overview
 
-These guidelines describe how security researchers may responsibly report potential security vulnerabilities affecting *.zeffy.com. By participating, you agree to follow these rules. We appreciate your help in keeping our systems and users safe.
+These guidelines describe how security researchers may responsibly report potential security vulnerabilities affecting *.bankalhabib.com. By participating, you agree to follow these rules. We appreciate your help in keeping our systems and users safe.
 
 2. Scope
 
 In scope:
 
-· All subdomains of zeffy.com (wildcard scope: *.zeffy.com)
+· All subdomains of bankalhabib.com (wildcard scope: *.bankalhabib.com)
 
 Out of scope (unless explicitly agreed otherwise):
 
@@ -24,7 +24,7 @@ Out of scope (unless explicitly agreed otherwise):
 · Denial of Service (DoS/DDoS) testing
 · Spam or automated scanning that degrades service availability
 
-If you are unsure whether a target falls within scope, contact us at security@zeffy.com before testing.
+If you are unsure whether a target falls within scope, contact us at security@bankalhabib.com before testing.
 
 3. Rules of Engagement
 
@@ -41,7 +41,7 @@ By testing, you agree to:
 
 4. How to Report
 
-Send all reports to security@zeffy.com.
+Send all reports to security@bankalhabib.com.
 
 Please include:
 
@@ -51,7 +51,7 @@ Please include:
 · Your contact details for follow-up
 · Whether you intend to publish (and when)
 
-Encryption: If you need to send sensitive details, request our PGP key at security@zeffy.com before sending.
+Encryption: If you need to send sensitive details, request our PGP key at security@bankalhabib.com before sending.
 
 5. Disclosure Process & Timeline
 
@@ -67,10 +67,10 @@ We will not pursue legal action or initiate complaints against researchers who:
 
 · Act in good faith and follow these guidelines
 · Test only within the defined scope
-· Report findings promptly to security@zeffy.com
+· Report findings promptly to security@bankalhabib.com
 · Avoid privacy violations, data destruction, and service disruption
 
-If you accidentally cause harm or access more data than intended, stop immediately and report it to security@zeffy.com.
+If you accidentally cause harm or access more data than intended, stop immediately and report it to security@bankalhabib.com.
 
 7. Exclusions
 
@@ -85,4 +85,4 @@ The following are generally not considered valid vulnerabilities under this prog
 
 8. Questions
 
-For any questions about scope, testing, or these guidelines, contact security@zeffy.com before proceeding.
+For any questions about scope, testing, or these guidelines, contact security@bankalhabib.com before proceeding.
